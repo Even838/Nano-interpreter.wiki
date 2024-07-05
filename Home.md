@@ -15,6 +15,16 @@ Tex e o responsável por imprimir um texto na tela
 ## color f
 O comando color f muda a cor de fundo do site suporte até agora a verde e azul
 
+## compilador 
+
+Use "#" para inicia a compilação do Código 
+
+Tex(olá mundo) -- entrada 
+
+#-- compilador 
+
+Olá mundo -- saída
+
 ## informações
 
 Beta 0.1 
