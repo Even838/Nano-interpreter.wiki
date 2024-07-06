@@ -13,7 +13,7 @@ Tex e o responsável por imprimir um texto na tela
 //  criar index.css
 
 ## color f
-O comando color f muda a cor de fundo do site suporte até agora a verde e azul
+O comando color f muda a cor de fundo do site suporte até agora a verde e azul e preto
 
 ## compilador 
 
@@ -27,6 +27,6 @@ Olá mundo -- saída
 
 ## informações
 
-Beta 0.1 
+Beta 0.0..2
 
 Feito por even dev 
