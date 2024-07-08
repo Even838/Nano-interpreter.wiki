@@ -43,6 +43,8 @@ Tex(digite seu nome)
 
 Create input
 #
+Também e possivel fazer um input do tipo number com o comando
+Create_input(n)
 
 ## usando datas 
 Use o comando "new date = "unidade medida do tempo“ 
