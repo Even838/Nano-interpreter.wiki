@@ -44,6 +44,33 @@ Tex(digite seu nome)
 Create input
 #
 
+## usando datas 
+Use o comando "new date = "unidade medida do tempo“ 
+
+New date = date 
+Mostra a data completa ano mês hora minuto segundo
+
+New date = ano 
+Mostra o ao atual
+
+New date = mês
+Mostra o mês atual
+
+New date = dia
+Mostra o dia atual
+
+New date = hora
+Mostra a hora atual
+
+New date = minuto
+Mostra o minuto atual
+
+New date = segundo
+Mostra o segundo atual
+
+## radow() 
+Gera um número aleatório de 1 a 230
+
 ## compilador 
 
 Use "#" para inicia a compilação do Código 
