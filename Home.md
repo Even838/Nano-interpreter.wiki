@@ -33,6 +33,7 @@ O comando color f muda a cor de fundo do site suporte até agora a verde e azul 
 ## input
 Para criar um campo de texto editavel ou input em nano + use
 
+
 Create_input
 
 ### DESAFIO faça um progama que pergunte o nome do usuário 
@@ -72,6 +73,14 @@ Mostra o segundo atual
 
 ## radow() 
 Gera um número aleatório de 1 a 230
+
+## aprendendo a usar a call
+
+Call e a biblioteca nano que permite fazer programas com cálculos matemáticos 
+
+### ::raiz 
+
+Criar AUTOMATICAMENTE um campo de input (n) que calcula a raiz quadrada do número solicitado pelo input
 
 ## compilador 
 
