@@ -74,11 +74,25 @@ Mostra o segundo atual
 ## radow() 
 Gera um número aleatório de 1 a 230
 
+## lmn 
+Lmn e a linguagem de marcação na nano aparenta a Sidex básica 
+
+Entre os "[]" esta o nome do altor do projeto 
+
+Ente os "/*" esta o nome do projeto
+
+Os "*" são os parágrafos 
+
+E os "#" criar os tópicos
+
+Lmn e usadas para  facilitar a documentação de projetos
+
 ## aprendendo a usar a call
 
 Call e a biblioteca nano que permite fazer programas com cálculos matemáticos 
 
 ### ::raiz 
+
 
 Criar AUTOMATICAMENTE um campo de input (n) que calcula a raiz quadrada do número solicitado pelo input
 
