@@ -20,6 +20,18 @@ Ola
 
 Mundo
 
+## variáveis
+Para criar uma variável use "var nome vá variável = valor vá variável"
+Exemplo
+Var cor = azul
+
+
+## lop for 
+Para criar um lop de repetição use
+For (número de repetição) {código) 
+Exemplo
+For(3){tex(olá mundo) }
+
 ## criando arquivo HTML e CSS
 
 /* criar index.HTML
